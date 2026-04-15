@@ -1,0 +1,19 @@
+User-agent: Googlebot
+Allow: /website/
+Disallow: /
+
+User-agent: Bingbot
+Allow: /website/
+Disallow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /website/
+Disallow: /
+
+Sitemap: https://koalakids.ae/sitemap.xml
